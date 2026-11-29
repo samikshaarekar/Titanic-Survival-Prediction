@@ -52,7 +52,7 @@ Project Workflow
 
 # Current Progress
 
-Completed:
+# Completed:
 
 Project setup and GitHub repository.
 
@@ -62,7 +62,7 @@ Dataset collection and inspection.
 
 Exploratory Data Analysis (EDA).
 
-Upcoming:
+# Upcoming:
 
 Data preprocessing and feature engineering.
 
