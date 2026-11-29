@@ -1,2 +1,4 @@
 # Titanic-Survival-Prediction
-Full-Stack Machine Learning application for prediction Titanic passenger survival using classification algorithms, React.js and FastAPI.
+A Full-Stack Machine Learning Web Application.
+
+Project development started!
