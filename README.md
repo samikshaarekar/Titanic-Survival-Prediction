@@ -52,26 +52,73 @@ Project Workflow
 
 # Current Progress
 
-# Completed:
+# Project Progress
 
-Project setup and GitHub repository.
+# Phase 1 – Project Setup
 
-Python environment and library installation.
+Project folder structure created.
 
-Dataset collection and inspection.
+Python virtual environment configured.
 
-Exploratory Data Analysis (EDA).
+Dependencies installed.
 
-# Upcoming:
+GitHub repository created.
 
-Data preprocessing and feature engineering.
+Titanic dataset downloaded and organized.
 
-Model training and evaluation.
+# Phase 2 – Exploratory Data Analysis (EDA)
 
-Backend and frontend development.
+Survival distribution analysis.
 
-Database integration and deployment.
+Gender and survival analysis.
 
-Project Status
+Passenger class and survival analysis.
 
-Currently under development.
+Age and fare distribution.
+
+Missing values and duplicate analysis.
+
+Descriptive statistics.
+
+# Phase 3 – Data Preprocessing and Feature Engineering
+
+Created new features: Title, FamilySize, IsAlone, HasCabin, Deck and FarePerPerson.
+
+Identified and treated missing values.
+
+Separated PassengerId from model features.
+
+Applied One-Hot Encoding.
+
+Applied StandardScaler.
+
+Validated processed datasets.
+
+Prepared final training, validation and testing datasets.
+
+Status: Completed
+
+# Current Dataset Preparation Results
+
+Dataset      Rows   Features
+Training     712       35
+Validation   179       35 
+Testing      418       35
+
+The training and validation datasets also contain the Survived target column.
+
+# Upcoming Phases
+
+Phase 4: Machine Learning Model Development
+
+Phase 5: FastAPI Backend Development
+
+Phase 6: React.js Frontend Development
+
+Phase 7: PostgreSQL Database Integration
+
+Phase 8: Deployment
+
+# Project Goal
+
+To develop an interactive web application that accepts passenger details and predicts the probability of survival using a trained machine learning model.
