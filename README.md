@@ -101,8 +101,11 @@ Status: Completed
 # Current Dataset Preparation Results
 
 Dataset      Rows   Features
+
 Training     712       35
+
 Validation   179       35 
+
 Testing      418       35
 
 The training and validation datasets also contain the Survived target column.
