@@ -96,6 +96,22 @@ Validated processed datasets.
 
 Prepared final training, validation and testing datasets.
 
+# Phase 4 – Machine Learning Model Development
+
+Completed training and evaluation of three classification models:
+
+- Logistic Regression – 83.80% accuracy
+- Random Forest – 82.12% accuracy
+- Decision Tree – 77.65% accuracy
+
+**Best Performing Model:** Logistic Regression
+
+The Logistic Regression model was selected based on its validation accuracy.
+
+Trained models and the selected best model are saved using Joblib in the `backend/model/` directory.
+
+Model performance comparison is saved in `backend/data/model_comparison.csv`.
+
 Status: Completed
 
 # Current Dataset Preparation Results
@@ -111,8 +127,6 @@ Testing      418       35
 The training and validation datasets also contain the Survived target column.
 
 # Upcoming Phases
-
-Phase 4: Machine Learning Model Development
 
 Phase 5: FastAPI Backend Development
 
